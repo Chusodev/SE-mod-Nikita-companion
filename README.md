@@ -1,6 +1,7 @@
 # Nikita: un gato compañero para Skyrim
 
 Mod para **Skyrim Anniversary Edition** que añade a Nikita, un gato que te acompaña y pelea a tu lado. Está inspirado en el gato real de una amiga.
+![Nikita invocado delante del jugador, con el hechizo en las manos](Images/20261224132518_1.jpg)
 
 ## Características
 
@@ -12,6 +13,9 @@ Mod para **Skyrim Anniversary Edition** que añade a Nikita, un gato que te acom
 ## Requisitos
 
 - Skyrim Anniversary Edition.
+
+## Descarga
+Link: https://github.com/Chusodev/SE-mod-Nikita-companion/releases/download/1.0/SE-Nikita.zip
 
 ## Instalación manual
 
