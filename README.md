@@ -15,7 +15,7 @@ Mod para **Skyrim Anniversary Edition** que añade a Nikita, un gato que te acom
 - Skyrim Anniversary Edition.
 
 ## Descarga
-Link: https://github.com/Chusodev/SE-mod-Nikita-companion/releases/download/1.0/SE-Nikita.zip
+Link: https://github.com/Chusodev/SE-mod-Nikita-companion/releases/download/1.1/SE-Nikita-1.1.zip
 
 ## Instalación manual
 
@@ -26,10 +26,25 @@ Link: https://github.com/Chusodev/SE-mod-Nikita-companion/releases/download/1.0/
 ```
 Data/
 ├── Nikita.esp
-└── Scripts/
-    ├── NikitaInvocarEffect.pex
-    ├── NikitaDarHechizo.pex
-    └── NikitaMaullidos.pex
+├── Meshes/
+│   └── Mihail Monsters and Animals/Skeever/House Cat/
+│       ├── mihailhousecat.nif
+│       ├── mihailhousecatHAT.nif
+│       └── skeleton.nif
+├── Textures/
+│   └── Mihail Monsters and Animals/Skeever/House Cat/
+│       └── (todos los archivos .dds)
+├── Sound/
+│   └── fx/mihailhousecat.esp/
+│       └── audioforcat.wav
+├── Scripts/
+│   ├── NikitaDarHechizo.pex
+│   ├── NikitaInvocarEffect.pex
+│   └── NikitaMaullidos.pex
+└── Source/Scripts/         
+    ├── NikitaDarHechizo.psc
+    ├── NikitaInvocarEffect.psc
+    └── NikitaMaullidos.psc
 ```
 
 5. Abre el juego, entra en el menú **Creations** (o **Mods**) y comprueba que `Nikita.esp` esté activado. Se hace con la tecla 'T' el abrir el menú de activación.
