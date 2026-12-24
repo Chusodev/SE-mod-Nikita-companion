@@ -14,6 +14,9 @@ Mod para **Skyrim Anniversary Edition** que añade a Nikita, un gato que te acom
 
 - Skyrim Anniversary Edition.
 
+## Descarga
+Link: https://github.com/Chusodev/SE-mod-Nikita-companion/releases/download/1.0/SE-Nikita.zip
+
 ## Instalación manual
 
 1. Localiza la carpeta `Data` de Skyrim. En Steam suele estar en:
